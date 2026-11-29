@@ -1,0 +1,7 @@
+git notes
+follow steps given in github when new repo is created
+init, add, commit, branch, set origin, push
+
+first changes
+1)landing page UI and a link to youtube video
+2)add two links in footer, terms & conditions and privacy policy
