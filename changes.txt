@@ -10,3 +10,4 @@ first changes
 1)landing page UI and a link to youtube video
 2)add two links in footer, terms & conditions and privacy policy placeholders
 3)add terms and conditions page with changes to base, landing and also css
+4)add privacy page with changes to base, landing and also css
