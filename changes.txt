@@ -2,6 +2,10 @@ git notes
 follow steps given in github when new repo is created
 init, add, commit, branch, set origin, push
 
+always use @ to mention a file to claude
+
+you create a block in base.html or templates which are inherited and updated by other files. using jinja templates
+
 first changes
 1)landing page UI and a link to youtube video
 2)add two links in footer, terms & conditions and privacy policy placeholders

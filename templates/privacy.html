@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+
+{% block title %}Privacy Policy — Spendify{% endblock %}
+
+{% block content %}
+
+<section class="legal-section">
+	<div class="hero-badge">Legal</div>
+	<h1 class="legal-title">Privacy Policy</h1>
+	<p class="legal-updated">Last updated: November 2026</p>
+
+	<div class="legal-card">
+		<h2>1. Data We Collect</h2>
+		<p>
+			To provide the Service, Spendify collects only the information needed to run your account
+			and track your expenses:
+		</p>
+		<ul>
+			<li><strong>Account details</strong> — your name, email address and a securely hashed password.</li>
+			<li><strong>Expense data</strong> — the amounts, categories, dates and descriptions you enter.</li>
+			<li><strong>Basic usage data</strong> — information such as login times, used to keep your account secure.</li>
+		</ul>
+		<p>
+			We do not collect bank account numbers, card details or connect to your financial institutions.
+		</p>
+
+		<h2>2. How We Use Your Data</h2>
+		<p>Your data is used solely to:</p>
+		<ul>
+			<li>Create and maintain your Spendify account.</li>
+			<li>Store, display and summarise your expenses, including category breakdowns and monthly reports.</li>
+			<li>Protect your account from unauthorised access.</li>
+			<li>Improve the reliability and features of the Service.</li>
+		</ul>
+		<p>
+			We never sell your personal information or expense data, and we do not use it for advertising.
+		</p>
+
+		<h2>3. Data Storage</h2>
+		<p>
+			Your data is stored in a secured database. Passwords are never stored in plain text. They are
+			hashed before being saved.
+		</p>
+		<p>
+			We keep your data for as long as your account is active. If you delete your account, your
+			personal information and expense records are permanently removed.
+		</p>
+
+		<h2>4. Third Party Services</h2>
+		<p>
+			Spendify does not share your personal or expense data with third parties. The website loads
+			fonts from Google Fonts, which may receive basic technical information (such as your IP address)
+			when pages are loaded. Their use of that information is governed by their own privacy policies.
+		</p>
+		<p>
+			If we introduce new third-party services in the future, we will update this policy accordingly.
+		</p>
+
+		<h2>5. Contact Us</h2>
+		<p>
+			If you have questions about this Privacy Policy or want to access, correct or delete your data,
+			please contact us at <a href="mailto:support@example.com">support@example.com</a>.
+		</p>
+		<p>
+			You can also review our <a href="{{ url_for('terms') }}">Terms and Conditions</a>.
+		</p>
+	</div>
+</section>
+
+{% endblock %}
