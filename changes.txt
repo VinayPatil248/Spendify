@@ -11,3 +11,4 @@ first changes
 2)add two links in footer, terms & conditions and privacy policy placeholders
 3)add terms and conditions page with changes to base, landing and also css
 4)add privacy page with changes to base, landing and also css
+5)change hero section(main UI) based on figma provided as an image
