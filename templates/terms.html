@@ -1,0 +1,139 @@
+{% extends "base.html" %}
+
+{% block title %}Terms and Conditions — Spendify{% endblock %}
+
+{% block head %}
+<style>
+	.legal-section {
+		max-width: 760px;
+		margin: 0 auto;
+		padding: 4rem 2rem 5rem;
+	}
+
+	.legal-title {
+		font-family: var(--font-display);
+		font-size: clamp(2rem, 4vw, 2.75rem);
+		line-height: 1.15;
+		color: var(--ink);
+		margin-bottom: 0.5rem;
+	}
+
+	.legal-updated {
+		font-size: 0.85rem;
+		color: var(--ink-faint);
+		margin-bottom: 2.5rem;
+	}
+
+	.legal-card {
+		background: var(--paper-card);
+		border: 1px solid var(--border);
+		border-radius: var(--radius-md);
+		padding: 2.5rem;
+	}
+
+	.legal-card h2 {
+		font-family: var(--font-display);
+		font-size: 1.35rem;
+		font-weight: 400;
+		color: var(--ink);
+		margin: 2rem 0 0.75rem;
+	}
+
+	.legal-card h2:first-child {
+		margin-top: 0;
+	}
+
+	.legal-card p,
+	.legal-card li {
+		color: var(--ink-soft);
+		font-size: 0.95rem;
+		line-height: 1.75;
+	}
+
+	.legal-card p+p {
+		margin-top: 0.75rem;
+	}
+
+	.legal-card ul {
+		padding-left: 1.25rem;
+		margin-top: 0.5rem;
+	}
+
+	.legal-card li+li {
+		margin-top: 0.35rem;
+	}
+
+	@media (max-width: 600px) {
+		.legal-section {
+			padding: 2.5rem 1rem 3rem;
+		}
+
+		.legal-card {
+			padding: 1.5rem;
+		}
+	}
+</style>
+{% endblock %}
+
+{% block content %}
+
+<section class="legal-section">
+	<div class="hero-badge">Legal</div>
+	<h1 class="legal-title">Terms and Conditions</h1>
+	<p class="legal-updated">Last updated: November 2026</p>
+
+	<div class="legal-card">
+		<h2>1. Acceptance of Terms</h2>
+		<p>
+			By creating an account or using Spendify ("the Service"), you agree to be bound
+			by these Terms and Conditions. If you do not agree with any part of these terms,
+			please do not use the Service.
+		</p>
+
+		<h2>2. Use of Service</h2>
+		<p>
+			Spendify is a personal expense tracking tool intended to help you record,
+			categorise and review your spending. You agree to:
+		</p>
+		<ul>
+			<li>Provide accurate information when registering for an account.</li>
+			<li>Keep your login credentials confidential and notify us of any unauthorised access.</li>
+			<li>Use the Service only for lawful, personal purposes.</li>
+			<li>Not attempt to disrupt, reverse-engineer or gain unauthorised access to the Service.</li>
+		</ul>
+		<p>
+			We reserve the right to suspend or terminate accounts that violate these terms.
+		</p>
+
+		<h2>3. User Data</h2>
+		<p>
+			You retain ownership of all expense data you enter into Spendify. We use your data
+			solely to provide and improve the Service, and we do not sell your personal
+			information to third parties.
+		</p>
+		<p>
+			You are responsible for the accuracy of the data you record. You may request
+			deletion of your account and associated data at any time.
+		</p>
+
+		<h2>4. Limitations of Liability</h2>
+		<p>
+			Spendify is provided "as is" without warranties of any kind. The Service is a
+			record-keeping tool and does not constitute financial, tax or legal advice.
+		</p>
+		<p>
+			To the fullest extent permitted by law, Spendify shall not be liable for any
+			indirect, incidental or consequential damages, including financial loss or loss
+			of data, arising from your use of or inability to use the Service.
+		</p>
+
+		<h2>5. Changes to Terms</h2>
+		<p>
+			We may update these Terms and Conditions from time to time. When we do, we will
+			revise the "Last updated" date at the top of this page. Continued use of the
+			Service after changes are posted constitutes your acceptance of the revised terms.
+		</p>
+	</div>
+</section>
+
+{% endblock %}
